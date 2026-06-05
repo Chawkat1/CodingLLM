@@ -1,0 +1,58 @@
+# ── Large training data (transfer via USB) ────────────────────────────────────
+*.jsonl
+
+# ── Cloned source repos (re-fetched by phase2_extract.py) ─────────────────────
+data/repos/
+
+# ── Python cache / build artifacts ────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── ML / training cache ────────────────────────────────────────────────────────
+unsloth_compiled_cache/
+*.safetensors
+*.bin
+*.pt
+*.ckpt
+*.gguf
+*.ggml
+outputs/
+runs/
+wandb/
+.cache/
+
+# ── FAISS / BM25 index artifacts ──────────────────────────────────────────────
+*.faiss
+*.index
+*.pkl
+
+# ── Media (large files; transfer via USB if needed) ───────────────────────────
+media/
+
+# ── Environment / secrets ──────────────────────────────────────────────────────
+.env
+.env.*
+*.env
+
+# ── Claude Code local settings (machine-specific permissions) ─────────────────
+.claude/settings.local.json
+
+# ── OS noise ──────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Rust build artifacts (claw-code-main already has its own .gitignore) ──────
+target/
+
+# ── Virtual environments ───────────────────────────────────────────────────────
+venv/
+.venv/
+env/

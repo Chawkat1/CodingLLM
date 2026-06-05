@@ -1,0 +1,18 @@
+Given the following Spring Boot Java code chunk, write exactly one natural-language instruction that a developer would type in a chat interface to request this code.
+
+Code context:
+{context}
+
+Code:
+```java
+{code}
+```
+
+Rules:
+- Use imperative style: "Create...", "Write...", "Implement...", "Add...", "Build..."
+- Be specific: mention the class type (controller, service, entity, repository), endpoint paths or method signatures, relevant Spring Boot annotations (@RestController, @Transactional, @Entity, etc.), and any JPA relationships, security concerns, or validation constraints visible in the code
+- Do NOT quote generic variable names verbatim (e.g. "result", "data", "item") — describe what they represent instead
+- Do NOT reveal the class name directly — describe what the class does
+- If the code is a config file (pom.xml, application.yml, application.properties), describe the configuration it achieves
+- Keep the instruction to 1–3 sentences
+- Output ONLY the instruction text — no preamble, labels, quotes, or explanation
